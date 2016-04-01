@@ -1,15 +1,12 @@
-Branch explanation:
+#Branch explanation:
 
-Master: 
-
+## Master:
 The current accepted best solution
 
-CompleteBottomUpRings:
-
+## CompleteBottomUpRings:
 Implementation of the original RINGS algorithm with complete dicendent counting in stead of only direct children counting when calculating k.
 
-GreaterThanOneMinusF:
-
+## GreaterThanOneMinusF:
 Implementation of a variant of the RINGS algorithm, where finding k is done as follows:
 sum(children of first k folders)/sum(total number of children) >= 1- f(k)
 
