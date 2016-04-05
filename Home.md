@@ -13,4 +13,9 @@ sum(children of first k folders)/sum(total number of children) >= 1- f(k)
 
 The only change from the original algorithm is ">= f(k)" has been changed to ">=1-f(k)"
 
+### Without Edges:
+Edge drawing is removed except for leaf nodes. Now when a leaf is encountered, the edge to it is drawn in stead of a circle.
+To distinguish between files and empty folders, an edge can be used for files and a circle for the folder.
 
+
+This can be expanded, such that in stead of an actual edge, a thumbnail is used.
